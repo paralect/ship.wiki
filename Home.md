@@ -1,3 +1,3 @@
 Table of Contents:
 
-https://github.com/paralect/ship.wiki.git
+[Testing before release](https://github.com/paralect/ship.wiki.git)
